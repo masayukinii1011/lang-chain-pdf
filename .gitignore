@@ -1,0 +1,10 @@
+# Python / Streamlit
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+.DS_Store
+.streamlit/
+.vscode/
+temp.pdf
